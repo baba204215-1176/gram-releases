@@ -1,17 +1,17 @@
 {
- "build": 27,
- "name": "v27",
- "apk": "Gram-v27.apk",
- "size": 69302879,
- "sha256": "8327fa76fff3d6884877e5ea3e3165a910b0311922db442ba660ed70a46e64f6",
+ "build": 28,
+ "name": "v28",
+ "apk": "Gram-v28.apk",
+ "size": 69485276,
+ "sha256": "fb2d1e1192ad706e2351743064ab26c07b60dbd73ea0b2bcd22c52837cb6bcbf",
  "cert_sha256": "52e3162416161f338fbaf239fa33c8eadc0210314b0b86e0310dedf91eb7c07e",
- "notes_hi": "1. 8 नई skins, नए सुंदर background के साथ: Cosmos, Saffron Dusk, Borealis, Peacock, Velvet, Thar, Abyss, Tea Garden।\n2. «Create your own skin»: किसी भी skin के रंग, बुलबुले और background मिलाकर अपनी skin बनाएँ; ऊपर चुनते ही झलक दिखती है।\n3. ज़रूरी सिग्नल अब उल्टी गिनती के पीछे नहीं रुकता; master switch बंद हो तो कब से बंद है, साफ़ दिखता है।\n4. रात में धीमी होती आवाज़ में ईयरफ़ोन का बटन अब कहानी नहीं रोकता; प्लेयर बंद हो तो Play से पिछली कहानी चलती है।",
+ "notes_hi": "1. डाउनलोड बहुत तेज़: अब 8 कनेक्शन (प्रीमियम पर), तेज़ कनेक्शन को ज़्यादा काम; चलते डाउनलोड पर ⋮ से 4 / 8 / 16 चुनें।\n2. नया «Mirror»: किसी चैनल / ग्रुप में संदेश आते ही, नाम हटाकर, आपके किसी भी खाते के चैट में अपने-आप पहुँचे।\n3. वेब प्रॉक्सी लिंक भी चलते हैं; नेटवर्क का अंदरूनी हिस्सा नए टेलीग्राम के सुधारों के साथ।",
  "previous": {
-  "build": 26,
-  "name": "v26",
+  "build": 27,
+  "name": "v27",
   "apk": "Gram-previous.apk",
-  "size": 69064803,
-  "sha256": "ac1e85c539856ab0ac9ddab48067863a5ef994d09909cabb27d2f7b01bba017d",
+  "size": 69302879,
+  "sha256": "8327fa76fff3d6884877e5ea3e3165a910b0311922db442ba660ed70a46e64f6",
   "cert_sha256": "52e3162416161f338fbaf239fa33c8eadc0210314b0b86e0310dedf91eb7c07e",
   "rollback_ok": true
  }

@@ -1,17 +1,17 @@
 {
- "build": 31,
- "name": "v31",
- "apk": "Gram-v31.apk",
- "size": 69601151,
- "sha256": "73ab9208c2fd1bd49cb7a69b8a2beb0faa16ceef06390a4cd9b32a1fee207b12",
+ "build": 32,
+ "name": "v32",
+ "apk": "Gram-v32.apk",
+ "size": 69634808,
+ "sha256": "fc4bef5ce4a04f86101517832a7e531541363da12e241918531e686660314021",
  "cert_sha256": "52e3162416161f338fbaf239fa33c8eadc0210314b0b86e0310dedf91eb7c07e",
- "notes_hi": "1. तेज़ डाउनलोड: बिना Premium वाले खाते में 8 या 16 कनेक्शन चुने हों तो अब सच में उतने ही काम करते हैं (पहले लगभग 4)।\n2. Premium खाते से 1 GB से बड़ी फ़ाइल भेजने में अब 8 कनेक्शन (पहले 4)।\n3. Telegram बिना Premium वाले खाते की स्पीड रोके तो सूचना में एक दबाव: «Premium अकाउंट से डाउनलोड करें» — वही फ़ाइल आपके Premium खाते से पूरी तेज़ी से (public / जुड़े हुए चैनल-ग्रुप में)।",
+ "notes_hi": "1. Mirror अब आसान: source और target दोनों में निजी चैट, बॉट, Saved Messages, ग्रुप और चैनल — सब चुने जा सकते हैं।\n2. चैट चुनने का नया पन्ना: खाता चुनें, खोजें, और All / Private / Groups / Channels बटन से छाँटें; एक दबाव में चुनें।\n3. किसी भी निजी चैट या Saved Messages के ⋮ में भी «Mirror» → «इस चैट से कॉपी» / «इस चैट में कॉपी»।",
  "previous": {
-  "build": 30,
-  "name": "v30",
+  "build": 31,
+  "name": "v31",
   "apk": "Gram-previous.apk",
-  "size": 69592028,
-  "sha256": "1df078bdad602bd95dba6518aec90ab2332814420f0d75e0ab90f5ab2d1cd571",
+  "size": 69601151,
+  "sha256": "73ab9208c2fd1bd49cb7a69b8a2beb0faa16ceef06390a4cd9b32a1fee207b12",
   "cert_sha256": "52e3162416161f338fbaf239fa33c8eadc0210314b0b86e0310dedf91eb7c07e",
   "rollback_ok": true
  }

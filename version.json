@@ -1,17 +1,17 @@
 {
- "build": 39,
- "name": "v39",
- "apk": "Gram-v39.apk",
- "size": 70877232,
- "sha256": "db8aefd1da617d0f37da54909d226cc50e5f650fcc70a42e2c3096cf91080028",
+ "build": 40,
+ "name": "v40",
+ "apk": "Gram-v40.apk",
+ "size": 70878373,
+ "sha256": "4605c8ab3b293260694f9d967b737c97852ec9aca6df30a7269f2a98ddf1e3a4",
  "cert_sha256": "52e3162416161f338fbaf239fa33c8eadc0210314b0b86e0310dedf91eb7c07e",
- "notes_hi": "1. ऐप खोलते समय आने वाली «Privacy warning» (पासवर्ड/गोपनीयता वाली) परेशान करने वाली चेतावनी अब नहीं आएगी।\n2. भीतरी सुधार — ऐप पहले जैसा ही चलेगा।",
+ "notes_hi": "1. भीतरी सुधार — ऐप पहले जैसा ही चलेगा।",
  "previous": {
-  "build": 38,
-  "name": "v38",
+  "build": 39,
+  "name": "v39",
   "apk": "Gram-previous.apk",
-  "size": 70868371,
-  "sha256": "ecd145cbee37c774e0d5ee333eddcf68321d868442a7fea101c2ba79f953e58b",
+  "size": 70877232,
+  "sha256": "db8aefd1da617d0f37da54909d226cc50e5f650fcc70a42e2c3096cf91080028",
   "cert_sha256": "52e3162416161f338fbaf239fa33c8eadc0210314b0b86e0310dedf91eb7c07e",
   "rollback_ok": true
  }

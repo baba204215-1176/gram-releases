@@ -1,17 +1,17 @@
 {
- "build": 40,
- "name": "v40",
- "apk": "Gram-v40.apk",
- "size": 70878373,
- "sha256": "4605c8ab3b293260694f9d967b737c97852ec9aca6df30a7269f2a98ddf1e3a4",
+ "build": 41,
+ "name": "v41",
+ "apk": "Gram-v41.apk",
+ "size": 70875585,
+ "sha256": "328a1d9330903336a498da53d78b29add57d61541e6c9eaf1d39b9475c06ca04",
  "cert_sha256": "52e3162416161f338fbaf239fa33c8eadc0210314b0b86e0310dedf91eb7c07e",
  "notes_hi": "1. भीतरी सुधार — ऐप पहले जैसा ही चलेगा।",
  "previous": {
-  "build": 39,
-  "name": "v39",
+  "build": 40,
+  "name": "v40",
   "apk": "Gram-previous.apk",
-  "size": 70877232,
-  "sha256": "db8aefd1da617d0f37da54909d226cc50e5f650fcc70a42e2c3096cf91080028",
+  "size": 70878373,
+  "sha256": "4605c8ab3b293260694f9d967b737c97852ec9aca6df30a7269f2a98ddf1e3a4",
   "cert_sha256": "52e3162416161f338fbaf239fa33c8eadc0210314b0b86e0310dedf91eb7c07e",
   "rollback_ok": true
  }
